@@ -45,16 +45,6 @@ Knowledge-graph RAG for documents and code, measured against a vector baseline o
 
 Stack: Python 3.11, Pydantic v2, NetworkX, Neo4j, tree-sitter, sentence-transformers, pytest
 
-### [MERIT](https://github.com/sammyjdev/merit) (archived)
-A LangGraph agent that reads a job posting and says whether my profile fits.
-
-- Six-node StateGraph with SQLite checkpoints, so a session that dies mid-run resumes where it stopped.
-- The graph stops for human approval before any outbound effect.
-- A deterministic check drops any verdict whose evidence is not literally in the profile.
-- 95.4% mean agreement on a 114-verdict golden set from 29 real postings, against a CI gate of 80%.
-
-Stack: Python, LangGraph, LangChain, LangSmith, SQLite
-
 Also public: [RPG Master AI](https://github.com/sammyjdev/rpg-master-ai), a multilingual RAG system in Java 21 and Spring AI with 14 ADRs, and [gate over model](https://github.com/sammyjdev/gate-over-model), benchmarks showing that in an agentic TDD loop the verification gate limits quality more than the implementer model does.
 
 ## Earlier work
