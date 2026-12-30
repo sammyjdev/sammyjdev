@@ -46,6 +46,7 @@ Knowledge-graph RAG for documents and code, measured against a vector baseline o
 Stack: Python 3.11, Pydantic v2, NetworkX, Neo4j, tree-sitter, sentence-transformers, pytest
 
 Also public: 
+
 **[quicksave-rag](https://github.com/sammyjdev/quicksave-rag)**: a retrieval lab with dated decision records. The right page was in the first 5 results for 95 of 100 final questions (95% interval 88.8 to 97.8, one run, 2026-12-21). It also has an agent that runs model-written Python behind tested barriers. Code written by AI agents under my direction.
 
 **[RPG Master AI](https://github.com/sammyjdev/rpg-master-ai)**, a multilingual RAG system in Java 21 and Spring AI with 14 ADRs, and [gate over model](https://github.com/sammyjdev/gate-over-model), benchmarks showing that in an agentic TDD loop the verification gate limits quality more than the implementer model does.
