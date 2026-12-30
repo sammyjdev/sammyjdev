@@ -45,7 +45,19 @@ Knowledge-graph RAG for documents and code, measured against a vector baseline o
 
 Stack: Python 3.11, Pydantic v2, NetworkX, Neo4j, tree-sitter, sentence-transformers, pytest
 
-### [quicksave-rag](https://github.com/sammyjdev/quicksave-rag): a retrieval lab with dated decision records. The right page was in the first 5 results for 95 of 100 final questions (95% interval 88.8 to 97.8, one run, 2026-12-21). It also has an agent that runs model-written Python behind tested barriers. Code written by AI agents under my direction.
+
+### [quicksave-rag](https://github.com/sammyjdev/quicksave-rag)
+One-person retrieval lab over Creative Commons rules text that shows how results get decided, with dated decision records and written limits. It is not a product.
+
+- Keyword, vector and hybrid search over page-sized passages, with an optional reranker. The arm is chosen on 83 development questions; 100 final questions are scored once.
+- The right page was in the first 5 results for 95 of 100 final questions (95% interval 88.8 to 97.8, one run, 2026-12-21), against 67 in the first round with local models only. Several things changed at once, so the gain has no isolated cause.
+- Quality cost time. On the final questions, the best arm has a p95 latency of 7.08 s, and no arm on the development set got its p95 down to 1.6 s.
+- I withdrew and replaced the first regression gate rule and wrote down the retraction.
+- A data agent runs model-written Python inside bubblewrap with no network, no user files, no key and fixed limits. Each barrier has a test, and the public test run fails if one is skipped.
+- Hard spend ceilings are read before every call, with an append-only ledger.
+- 10 decision records, 386 tests passing in CI (0 skipped). Code written by AI agents under my direction.
+
+Stack: Python 3.12, PyTorch, Transformers, NumPy, pypdf, bubblewrap, GitHub Actions, OSV-Scanner
 
 Also public: 
 
